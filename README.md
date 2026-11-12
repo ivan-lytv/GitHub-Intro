@@ -106,4 +106,4 @@ Use this [web-compiler](https://cpp.sh/) to check the code out. In this exapmle,
 
 ## The image I like
 Here is an image I really like. It's from over a year ago and is a very comforing memory, even though a lot has changed since.
-![img](images\nice.jpg)
+![img](images/nice.jpg)
