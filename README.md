@@ -31,7 +31,7 @@ $$
 a \times b = \|a\|\|b\|sin(\theta)
 $$
 
-, - this is the cross product of two vectors: $a$ and $b$ are vectors, $\theta$ is the angle between them
+, - this is the cross product of two vectors: $a$ and $b$ are vectors, $\theta$ is the angle between them;
 
 $$
 K = \sqrt{(s-a)(s-b)(s-c)(s-d)}
@@ -43,7 +43,7 @@ $$
 s = \frac{a+b+c+d}{2}
 $$
 
-, - this is the Brahmagupta's formula used to find the area of any convex cyclic quadrilateral: $a, b, c, d$ are lengths of the sides
+, - this is the Brahmagupta's formula used to find the area of any convex cyclic quadrilateral: $a, b, c, d$ are lengths of the sides;
 
 $$
 f(x) = \displaystyle\sum_{i=1}^{\infty}a^n\cos(b^n\pi x)
@@ -55,19 +55,19 @@ $$
 ab > 1+\frac{3}{2}\pi
 $$
 
-, - this is the Weierstrass function, whish is continious everywhere but differentiable nowhere
+, - this is the Weierstrass function, whish is continious everywhere but differentiable nowhere;
 
 $$
 (\cos \alpha + i\sin \alpha)^n=\cos n\alpha +i\sin n\alpha
 $$
 
-, - this is de Moivere's formula: $x$ is any real number, $n$ is any integer, $i$ is the immaginary unit
+, - this is de Moivere's formula: $x$ is any real number, $n$ is any integer, $i$ is the immaginary unit;
 
 $$
 F_0=0, F_1=1, F_n = F_{n-1} + F_{n-2}
 $$
 
-, - this is the Fibonacci's sequence, where $n$ is the number of the element
+, - this is the Fibonacci's sequence, where $n$ is the number of the element;
 
 $$
 I_n=
@@ -79,7 +79,7 @@ I_n=
     \end{bmatrix}
 $$
 
-, - this is an identity matrix of size $n$
+, - this is an identity matrix of rank $n$;
 
 $$
 \begin{cases}
@@ -90,6 +90,8 @@ $$
     \eta -\zeta +6\xi +2\psi +26\chi = 0
 \end{cases}
 $$
+
+, - this is a system of linear equations: $\eta, \zeta, \xi, \psi, \chi$ denote the unknown variables;
 
 ## My coding skills
 I am skilled enough to do some coding - here is one of the examples:
